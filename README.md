@@ -1,9 +1,14 @@
-# Nocturne
+# Nocturne OLED
 
-Pure black (`#000000`) OLED VS Code theme with `#45A081` emerald comments and zero italics.
+Pure black (`#000000`) OLED dark theme for VS Code with `#45A081` emerald accents.
 
-## Install Locally
+## Install
+
+1. Open the **Extensions** view in VS Code (`Cmd+Shift+X` / `Ctrl+Shift+X`).
+2. Search for **Nocturne OLED** (`jordanohara.nocturne-theme`).
+3. Click **Install**, then select **Nocturne** from the Color Theme picker.
+
+Or install via the terminal:
 
 ```bash
-npx @vscode/vsce package --allow-missing-repository
-code --install-extension nocturne-theme-1.0.0.vsix --force
+code --install-extension jordanohara.nocturne-theme
