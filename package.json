@@ -2,8 +2,9 @@
   "name": "nocturne-theme",
   "displayName": "Nocturne OLED",
   "description": "Pure black OLED dark theme with #45A081 emerald accents and zero italics",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "jordanohara",
+  "icon": "icon.png",
   "engines": {
     "vscode": "^1.80.0"
   },
